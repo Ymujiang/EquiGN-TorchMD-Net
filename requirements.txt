@@ -1,0 +1,9 @@
+torch>=2.2
+torch-geometric>=2.4
+lightning>=2.1
+numpy>=1.24
+scipy>=1.11
+ase>=3.22
+pytest>=7.4
+matplotlib>=3.7
+pyyaml>=6.0

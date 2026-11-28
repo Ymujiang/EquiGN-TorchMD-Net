@@ -1,0 +1,279 @@
+{
+  "ckpt_equivalence_chignolin": {
+    "max_dE": 7.62939453125e-06,
+    "max_dF": 4.231929779052734e-06
+  },
+  "systems": {
+    "alanine_dipeptide": {
+      "n_atoms": 22,
+      "modes": {
+        "canonical_h128": {
+          "params": 508133,
+          "plain": {
+            "ms_per_step": 14.2684,
+            "million_steps_per_day": 6.06,
+            "peak_vram_mb": 79.64
+          },
+          "torch_compile": {
+            "ms_per_step": 10.095,
+            "million_steps_per_day": 8.56,
+            "peak_vram_mb": 77.43
+          }
+        },
+        "matched_h228": {
+          "params": 1509233,
+          "plain": {
+            "ms_per_step": 14.4651,
+            "million_steps_per_day": 5.97,
+            "peak_vram_mb": 89.47
+          },
+          "torch_compile": {
+            "ms_per_step": 9.6155,
+            "million_steps_per_day": 8.99,
+            "peak_vram_mb": 85.72
+          }
+        },
+        "equign_h128": {
+          "params": 1473803,
+          "plain": {
+            "ms_per_step": 45.5983,
+            "million_steps_per_day": 1.89,
+            "peak_vram_mb": 123.08
+          },
+          "torch_compile": {
+            "ms_per_step": 21.0157,
+            "million_steps_per_day": 4.11,
+            "peak_vram_mb": 107.88
+          }
+        },
+        "equign_h128_ckpt": {
+          "params": 1473803,
+          "plain": {
+            "ms_per_step": 76.2937,
+            "million_steps_per_day": 1.13,
+            "peak_vram_mb": 87.46
+          },
+          "torch_compile": {
+            "skipped": "layer checkpointing uses plain eager"
+          }
+        }
+      }
+    },
+    "testosterone": {
+      "n_atoms": 49,
+      "modes": {
+        "canonical_h128": {
+          "params": 508133,
+          "plain": {
+            "ms_per_step": 13.9191,
+            "million_steps_per_day": 6.21,
+            "peak_vram_mb": 110.74
+          },
+          "torch_compile": {
+            "ms_per_step": 9.69,
+            "million_steps_per_day": 8.92,
+            "peak_vram_mb": 94.33
+          }
+        },
+        "matched_h228": {
+          "params": 1509233,
+          "plain": {
+            "ms_per_step": 13.9374,
+            "million_steps_per_day": 6.2,
+            "peak_vram_mb": 131.18
+          },
+          "torch_compile": {
+            "ms_per_step": 9.6591,
+            "million_steps_per_day": 8.94,
+            "peak_vram_mb": 115.56
+          }
+        },
+        "equign_h128": {
+          "params": 1473803,
+          "plain": {
+            "ms_per_step": 45.7513,
+            "million_steps_per_day": 1.89,
+            "peak_vram_mb": 266.23
+          },
+          "torch_compile": {
+            "ms_per_step": 25.1176,
+            "million_steps_per_day": 3.44,
+            "peak_vram_mb": 210.13
+          }
+        },
+        "equign_h128_ckpt": {
+          "params": 1473803,
+          "plain": {
+            "ms_per_step": 73.8929,
+            "million_steps_per_day": 1.17,
+            "peak_vram_mb": 136.4
+          },
+          "torch_compile": {
+            "skipped": "layer checkpointing uses plain eager"
+          }
+        }
+      }
+    },
+    "chignolin": {
+      "n_atoms": 166,
+      "modes": {
+        "canonical_h128": {
+          "params": 508133,
+          "plain": {
+            "ms_per_step": 13.0808,
+            "million_steps_per_day": 6.61,
+            "peak_vram_mb": 222.75
+          },
+          "torch_compile": {
+            "ms_per_step": 9.8394,
+            "million_steps_per_day": 8.78,
+            "peak_vram_mb": 161.63
+          }
+        },
+        "matched_h228": {
+          "params": 1509233,
+          "plain": {
+            "ms_per_step": 13.1161,
+            "million_steps_per_day": 6.59,
+            "peak_vram_mb": 295.65
+          },
+          "torch_compile": {
+            "ms_per_step": 9.5533,
+            "million_steps_per_day": 9.04,
+            "peak_vram_mb": 232.67
+          }
+        },
+        "equign_h128": {
+          "params": 1473803,
+          "plain": {
+            "ms_per_step": 43.3672,
+            "million_steps_per_day": 1.99,
+            "peak_vram_mb": 830.95
+          },
+          "torch_compile": {
+            "ms_per_step": 21.0434,
+            "million_steps_per_day": 4.11,
+            "peak_vram_mb": 603.27
+          }
+        },
+        "equign_h128_ckpt": {
+          "params": 1473803,
+          "plain": {
+            "ms_per_step": 75.9576,
+            "million_steps_per_day": 1.14,
+            "peak_vram_mb": 296.78
+          },
+          "torch_compile": {
+            "skipped": "layer checkpointing uses plain eager"
+          }
+        }
+      }
+    },
+    "dhfr": {
+      "n_atoms": 2489,
+      "modes": {
+        "canonical_h128": {
+          "params": 508133,
+          "plain": {
+            "ms_per_step": 19.8588,
+            "million_steps_per_day": 4.35,
+            "peak_vram_mb": 2409.03
+          },
+          "torch_compile": {
+            "ms_per_step": 14.0048,
+            "million_steps_per_day": 6.17,
+            "peak_vram_mb": 1684.62
+          }
+        },
+        "matched_h228": {
+          "params": 1509233,
+          "plain": {
+            "ms_per_step": 35.488,
+            "million_steps_per_day": 2.43,
+            "peak_vram_mb": 4055.72
+          },
+          "torch_compile": {
+            "ms_per_step": 26.8563,
+            "million_steps_per_day": 3.22,
+            "peak_vram_mb": 2922.93
+          }
+        },
+        "equign_h128": {
+          "params": 1473803,
+          "plain": {
+            "ms_per_step": 136.5231,
+            "million_steps_per_day": 0.63,
+            "peak_vram_mb": 13618.87
+          },
+          "torch_compile": {
+            "ms_per_step": 67.6621,
+            "million_steps_per_day": 1.28,
+            "peak_vram_mb": 9620.17
+          }
+        },
+        "equign_h128_ckpt": {
+          "params": 1473803,
+          "plain": {
+            "ms_per_step": 187.9197,
+            "million_steps_per_day": 0.46,
+            "peak_vram_mb": 3934.74
+          },
+          "torch_compile": {
+            "skipped": "layer checkpointing uses plain eager"
+          }
+        }
+      }
+    },
+    "factorIX": {
+      "n_atoms": 5807,
+      "modes": {
+        "canonical_h128": {
+          "params": 508133,
+          "plain": {
+            "ms_per_step": 40.6715,
+            "million_steps_per_day": 2.12,
+            "peak_vram_mb": 6105.67
+          },
+          "torch_compile": {
+            "ms_per_step": 28.3833,
+            "million_steps_per_day": 3.04,
+            "peak_vram_mb": 3737.77
+          }
+        },
+        "matched_h228": {
+          "params": 1509233,
+          "plain": {
+            "ms_per_step": 71.7872,
+            "million_steps_per_day": 1.2,
+            "peak_vram_mb": 9058.44
+          },
+          "torch_compile": {
+            "ms_per_step": 54.5681,
+            "million_steps_per_day": 1.58,
+            "peak_vram_mb": 6502.84
+          }
+        },
+        "equign_h128": {
+          "params": 1473803,
+          "plain": {
+            "error": "Exceeds 16 GB GPU VRAM without layer checkpointing"
+          },
+          "torch_compile": {
+            "error": "Exceeds 16 GB GPU VRAM without layer checkpointing"
+          }
+        },
+        "equign_h128_ckpt": {
+          "params": 1473803,
+          "plain": {
+            "ms_per_step": 421.5029,
+            "million_steps_per_day": 0.2,
+            "peak_vram_mb": 7884.16
+          },
+          "torch_compile": {
+            "skipped": "layer checkpointing uses plain eager"
+          }
+        }
+      }
+    }
+  }
+}

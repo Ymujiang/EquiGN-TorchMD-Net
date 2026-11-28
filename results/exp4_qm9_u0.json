@@ -1,0 +1,28 @@
+{
+  "runs": [
+    {
+      "model": "canonical_h128",
+      "params": 508133,
+      "val_u0_mae_mev": 42.894,
+      "test_u0_mae_mev": 42.942,
+      "test_u0_rmse_mev": 70.15,
+      "elapsed_sec": 304.1
+    },
+    {
+      "model": "matched_h228",
+      "params": 1509233,
+      "val_u0_mae_mev": 40.176,
+      "test_u0_mae_mev": 38.672,
+      "test_u0_rmse_mev": 65.171,
+      "elapsed_sec": 302.2
+    },
+    {
+      "model": "equign_h128",
+      "params": 1473803,
+      "val_u0_mae_mev": 30.326,
+      "test_u0_mae_mev": 29.8,
+      "test_u0_rmse_mev": 51.308,
+      "elapsed_sec": 962.9
+    }
+  ]
+}
