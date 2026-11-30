@@ -148,12 +148,9 @@ def run_mechanistic_probes(model, split, device):
     model.eval()
     rep = model.representation_model
     gamma_stats = {}
-    scale_ang_vals = []
     for li, layer in enumerate(rep.interactions):
         g = float(layer.gamma.detach().item())
-        sa = float(layer.scale_ang.detach().item())
-        scale_ang_vals.append(round(sa, 4))
-        gamma_stats[f"layer_{li}"] = {"gamma": round(g, 4), "scale_ang": round(sa, 4)}
+        gamma_stats[f"layer_{li}"] = {"gamma": round(g, 4)}
 
     bessel_w = [round(float(x), 4) for x in rep.bessel_expansion.w.detach().cpu().numpy()]
 

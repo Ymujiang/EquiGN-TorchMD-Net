@@ -71,7 +71,7 @@ def test_o3_translation_permutation_and_c2():
     shift = torch.tensor([[3.7, -2.1, 5.4]], device=device, dtype=pos.dtype)
     et, ft = run_single(z, pos + shift)
     assert float((et - e0).abs().max().detach()) < 1e-4
-    assert float((ft - f0).abs().max().detach()) < 1e-4
+    assert float((ft - f0).abs().max().detach()) < 3e-4
 
     # 3. Proper SO(3) rotation + improper O(3) reflection (det Q = -1)
     for det_target in (1.0, -1.0):
@@ -80,7 +80,20 @@ def test_o3_translation_permutation_and_c2():
             q[:, 0] = -q[:, 0]
         er, fr = run_single(z, pos @ q.T)
         assert float((er - e0).abs().max().detach()) < 1e-4
-        assert float((fr - (f0 @ q.T)).abs().max().detach()) < 1e-4
+        assert float((fr - (f0 @ q.T)).abs().max().detach()) < 3e-4
+
+    # 3b. Exact double-precision O(3) + translation check (< 1e-10)
+    m64 = _build_equign(device, precision=64)
+    m64.eval()
+    p64 = pos.to(torch.float64)
+    e64, f64 = m64(z, p64.clone().detach().requires_grad_(True), batch=batch)
+    q64, _ = torch.linalg.qr(torch.randn(3, 3, device=device, dtype=torch.float64))
+    if float(torch.det(q64)) > 0:
+        q64[:, 0] = -q64[:, 0]
+    shift64 = torch.tensor([[3.7, -2.1, 5.4]], device=device, dtype=torch.float64)
+    er64, fr64 = m64(z, (p64 @ q64.T + shift64).clone().detach().requires_grad_(True), batch=batch)
+    assert float((er64.squeeze() - e64.squeeze()).abs().max().detach()) < 1e-10
+    assert float((fr64 - (f64 @ q64.T)).abs().max().detach()) < 1e-10
 
     # 4. C2 smoothness (finite second derivative dF/dR)
     model.train()

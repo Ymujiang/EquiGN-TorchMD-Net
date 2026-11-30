@@ -1,0 +1,311 @@
+{
+  "systems": {
+    "alanine_dipeptide": {
+      "n_atoms": 22,
+      "modes": {
+        "painn_6l": {
+          "params": 1226213,
+          "plain": {
+            "ms_per_step": 23.064,
+            "million_steps_per_day": 3.75,
+            "peak_vram_mb": 91.38
+          },
+          "torch_compile": {
+            "ms_per_step": 12.4296,
+            "million_steps_per_day": 6.95,
+            "peak_vram_mb": 81.76
+          }
+        },
+        "equign_4l": {
+          "params": 1012611,
+          "plain": {
+            "ms_per_step": 33.2886,
+            "million_steps_per_day": 2.6,
+            "peak_vram_mb": 101.16
+          },
+          "torch_compile": {
+            "ms_per_step": 16.5739,
+            "million_steps_per_day": 5.21,
+            "peak_vram_mb": 89.79
+          }
+        },
+        "torchmd_et_6l": {
+          "params": 1397606,
+          "plain": {
+            "ms_per_step": 31.5554,
+            "million_steps_per_day": 2.74,
+            "peak_vram_mb": 100.79
+          },
+          "torch_compile": {
+            "ms_per_step": 33.4274,
+            "million_steps_per_day": 2.58,
+            "peak_vram_mb": 81.79
+          }
+        },
+        "tensornet_2l": {
+          "params": 777957,
+          "plain": {
+            "ms_per_step": 22.0313,
+            "million_steps_per_day": 3.92,
+            "peak_vram_mb": 78.46
+          },
+          "torch_compile": {
+            "ms_per_step": 14.3463,
+            "million_steps_per_day": 6.02,
+            "peak_vram_mb": 76.5
+          }
+        }
+      }
+    },
+    "testosterone": {
+      "n_atoms": 49,
+      "modes": {
+        "painn_6l": {
+          "params": 1226213,
+          "plain": {
+            "ms_per_step": 22.9391,
+            "million_steps_per_day": 3.77,
+            "peak_vram_mb": 160.64
+          },
+          "torch_compile": {
+            "ms_per_step": 12.242,
+            "million_steps_per_day": 7.06,
+            "peak_vram_mb": 118.74
+          }
+        },
+        "equign_4l": {
+          "params": 1012611,
+          "plain": {
+            "ms_per_step": 31.9505,
+            "million_steps_per_day": 2.7,
+            "peak_vram_mb": 200.4
+          },
+          "torch_compile": {
+            "ms_per_step": 17.2466,
+            "million_steps_per_day": 5.01,
+            "peak_vram_mb": 153.88
+          }
+        },
+        "torchmd_et_6l": {
+          "params": 1397606,
+          "plain": {
+            "ms_per_step": 33.4335,
+            "million_steps_per_day": 2.58,
+            "peak_vram_mb": 191.18
+          },
+          "torch_compile": {
+            "ms_per_step": 32.9258,
+            "million_steps_per_day": 2.62,
+            "peak_vram_mb": 115.39
+          }
+        },
+        "tensornet_2l": {
+          "params": 777957,
+          "plain": {
+            "ms_per_step": 20.7267,
+            "million_steps_per_day": 4.17,
+            "peak_vram_mb": 107.89
+          },
+          "torch_compile": {
+            "ms_per_step": 14.5353,
+            "million_steps_per_day": 5.94,
+            "peak_vram_mb": 99.56
+          }
+        }
+      }
+    },
+    "chignolin": {
+      "n_atoms": 166,
+      "modes": {
+        "painn_6l": {
+          "params": 1226213,
+          "plain": {
+            "ms_per_step": 25.3524,
+            "million_steps_per_day": 3.41,
+            "peak_vram_mb": 413.53
+          },
+          "torch_compile": {
+            "ms_per_step": 12.7915,
+            "million_steps_per_day": 6.75,
+            "peak_vram_mb": 261.09
+          }
+        },
+        "equign_4l": {
+          "params": 1012611,
+          "plain": {
+            "ms_per_step": 32.6359,
+            "million_steps_per_day": 2.65,
+            "peak_vram_mb": 594.0
+          },
+          "torch_compile": {
+            "ms_per_step": 16.8055,
+            "million_steps_per_day": 5.14,
+            "peak_vram_mb": 401.35
+          }
+        },
+        "torchmd_et_6l": {
+          "params": 1397606,
+          "plain": {
+            "ms_per_step": 35.087,
+            "million_steps_per_day": 2.46,
+            "peak_vram_mb": 539.3
+          },
+          "torch_compile": {
+            "ms_per_step": 34.5477,
+            "million_steps_per_day": 2.5,
+            "peak_vram_mb": 247.27
+          }
+        },
+        "tensornet_2l": {
+          "params": 777957,
+          "plain": {
+            "ms_per_step": 20.7857,
+            "million_steps_per_day": 4.16,
+            "peak_vram_mb": 224.54
+          },
+          "torch_compile": {
+            "ms_per_step": 15.9876,
+            "million_steps_per_day": 5.4,
+            "peak_vram_mb": 189.74
+          }
+        }
+      }
+    },
+    "dhfr": {
+      "n_atoms": 2489,
+      "modes": {
+        "painn_6l": {
+          "params": 1226213,
+          "plain": {
+            "ms_per_step": 68.1652,
+            "million_steps_per_day": 1.27,
+            "peak_vram_mb": 6350.1
+          },
+          "torch_compile": {
+            "ms_per_step": 28.5127,
+            "million_steps_per_day": 3.03,
+            "peak_vram_mb": 3574.58
+          }
+        },
+        "equign_4l": {
+          "params": 1012611,
+          "plain": {
+            "ms_per_step": 92.3189,
+            "million_steps_per_day": 0.94,
+            "peak_vram_mb": 9516.56
+          },
+          "torch_compile": {
+            "ms_per_step": 44.8784,
+            "million_steps_per_day": 1.93,
+            "peak_vram_mb": 6169.6
+          }
+        },
+        "equign_4l_ckpt": {
+          "params": 1012611,
+          "plain": {
+            "ms_per_step": 124.9493,
+            "million_steps_per_day": 0.69,
+            "peak_vram_mb": 3510.19
+          },
+          "torch_compile": {
+            "skipped": "layer checkpointing uses plain eager"
+          }
+        },
+        "torchmd_et_6l": {
+          "params": 1397606,
+          "plain": {
+            "ms_per_step": 95.7688,
+            "million_steps_per_day": 0.9,
+            "peak_vram_mb": 8612.98
+          },
+          "torch_compile": {
+            "ms_per_step": 53.4988,
+            "million_steps_per_day": 1.61,
+            "peak_vram_mb": 3274.5
+          }
+        },
+        "tensornet_2l": {
+          "params": 777957,
+          "plain": {
+            "ms_per_step": 30.4648,
+            "million_steps_per_day": 2.84,
+            "peak_vram_mb": 2885.9
+          },
+          "torch_compile": {
+            "ms_per_step": 25.3492,
+            "million_steps_per_day": 3.41,
+            "peak_vram_mb": 2258.9
+          }
+        }
+      }
+    },
+    "factorIX": {
+      "n_atoms": 5807,
+      "modes": {
+        "painn_6l": {
+          "params": 1226213,
+          "plain": {
+            "ms_per_step": 164.0551,
+            "million_steps_per_day": 0.53,
+            "peak_vram_mb": 14279.12
+          },
+          "torch_compile": {
+            "ms_per_step": 54.1644,
+            "million_steps_per_day": 1.6,
+            "peak_vram_mb": 8006.16
+          }
+        },
+        "equign_4l": {
+          "params": 1012611,
+          "plain": {
+            "ms_per_step": 9832.3636,
+            "million_steps_per_day": 0.01,
+            "peak_vram_mb": 21480.24
+          },
+          "torch_compile": {
+            "ms_per_step": 99.4473,
+            "million_steps_per_day": 0.87,
+            "peak_vram_mb": 13893.11
+          }
+        },
+        "equign_4l_ckpt": {
+          "params": 1012611,
+          "plain": {
+            "ms_per_step": 286.2424,
+            "million_steps_per_day": 0.3,
+            "peak_vram_mb": 7855.51
+          },
+          "torch_compile": {
+            "skipped": "layer checkpointing uses plain eager"
+          }
+        },
+        "torchmd_et_6l": {
+          "params": 1397606,
+          "plain": {
+            "ms_per_step": 30718.0129,
+            "million_steps_per_day": 0.0,
+            "peak_vram_mb": 19377.14
+          },
+          "torch_compile": {
+            "ms_per_step": 95.1902,
+            "million_steps_per_day": 0.91,
+            "peak_vram_mb": 7313.03
+          }
+        },
+        "tensornet_2l": {
+          "params": 777957,
+          "plain": {
+            "ms_per_step": 60.3916,
+            "million_steps_per_day": 1.43,
+            "peak_vram_mb": 6448.15
+          },
+          "torch_compile": {
+            "ms_per_step": 53.3842,
+            "million_steps_per_day": 1.62,
+            "peak_vram_mb": 5074.56
+          }
+        }
+      }
+    }
+  }
+}

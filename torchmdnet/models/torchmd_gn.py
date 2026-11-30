@@ -236,6 +236,12 @@ class TorchMD_GN(nn.Module):
             self.neighbor_embedding.reset_parameters()
         for interaction in self.interactions:
             interaction.reset_parameters()
+        self.final_norm.reset_parameters()
+        for mod in self.energy_head:
+            if isinstance(mod, nn.Linear):
+                nn.init.xavier_uniform_(mod.weight)
+                if mod.bias is not None:
+                    mod.bias.data.fill_(0)
 
     @torch.jit.unused
     def _forward_layer_ckpt(
@@ -400,7 +406,6 @@ class InteractionBlock(nn.Module):
             activation(),
             nn.Linear(num_filters, num_filters, dtype=dtype),
         )
-        self.scale_ang = nn.Parameter(torch.tensor(1.0, dtype=dtype))
         # factorized O(N) bidirectional center-neighbor context gating
         self.ctx_g = nn.Linear(hidden_channels, hidden_channels, dtype=dtype)
         # full PaiNN-style scalar-vector mixing projections

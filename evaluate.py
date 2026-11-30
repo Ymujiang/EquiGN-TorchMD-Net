@@ -99,6 +99,7 @@ def main():
         return
 
     state = torch.load(args.checkpoint, map_location=device, weights_only=False)
+    state = {k: v for k, v in state.items() if not k.endswith(".scale_ang")}
     model.load_state_dict(state, strict=True)
     e_mae, f_mae = evaluate_split(model, args.split, device)
     print(f"Checkpoint: {args.checkpoint}")

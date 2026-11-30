@@ -76,7 +76,6 @@ def build_variant(variant_name, device, std_val):
         for l in rep.interactions:
             disable_mod(l.proj_v)
             disable_mod(l.ang_mlp)
-            l.scale_ang.requires_grad = False
 
     elif variant_name == "no_ctx_gate":
         for l in rep.interactions:
